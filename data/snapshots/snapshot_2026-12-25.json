@@ -1,0 +1,246 @@
+{
+ "title": "Magnificent Monsters — Americas supply tracker",
+ "set_code": "MAMO",
+ "unit": "tuck box",
+ "street_date": "2026-09-04",
+ "snapshot_date": "2026-12-25",
+ "snapshot_local": "2026-12-25 09:24 CST",
+ "days_since_street": 112,
+ "confidence": "medium",
+ "msrp": 34.99,
+ "tcgplayer_box_market": 25.56,
+ "tcgplayer_display_market": 243.16,
+ "inputs": {
+  "mass_first_party": 94000,
+  "mass_label": "Target first-party CARRIED 94k+ (last good 2026-09-25). 2026-12-25: old A-1011726453 unavailable; Box Set A-1014336016 sold by third party (Collectors Emporium), no bought badge.",
+  "tcgplayer_boxes": 4096,
+  "tcgplayer_displays": 1053,
+  "amazon_marketplace_boxes": 3000,
+  "amazon_marketplace_displays": 100,
+  "amazon_first_party": 0,
+  "walmart": null,
+  "gamestop": null
+ },
+ "refresh_status": {
+  "target": "live_no_badge_carried",
+  "tcgplayer": "ok",
+  "amazon_box": "ok_live",
+  "amazon_display": "ok_live",
+  "walmart_proven": "blank",
+  "gamestop_proven": "blank",
+  "notes": [
+   "TCGPlayer 2026-12-25 live (3-mo/quarter window): box 4,096 @ $25.56, 86 listings; display 1,053 @ $243.16, 40 listings.",
+   "TCGPlayer longer windows (context only, not used): 6-mo box 8,958 / display 3,953.",
+   "Target: old PDP unavailable, A-1014336016 3P no badge; carried 94k+.",
+   "Amazon 2026-12-25: box 3K+ bought in past month (700+ bought in past week) ($29.9, Kings Games); display 100+ bought in past month ($238.87, BetterShopping4You) — marketplace, not Amazon 1P.",
+   "GMR serial tracker: 42 Americas / 18 E (updated 2026-09-14).",
+   "Do not annualize."
+  ]
+ },
+ "knobs": {
+  "mass_coverage": 1.2,
+  "tcgplayer_hobby_share": 0.25,
+  "marketplace_overlap_cushion": 0.04,
+  "unsold_in_channel": 0.15,
+  "us_share_of_americas": 0.88
+ },
+ "results": {
+  "tcgplayer_boxes_seen": 14626,
+  "amazon_marketplace_boxes_seen": 4000,
+  "proven_sold": 112626,
+  "estimated_sold": 523799,
+  "estimated_sold_low": 494781,
+  "estimated_sold_high": 557692,
+  "estimated_print": 602000,
+  "estimated_print_low": 569000,
+  "estimated_print_high": 641000,
+  "us_print": 529760,
+  "estimated_print_online_only": 201415.59999999998,
+  "estimated_print_online_only_low": 184751.33333333328,
+  "estimated_print_online_only_high": 223686.49999999997,
+  "us_print_online_only": 177245.72799999997,
+  "print_is_working_headline": true,
+  "estimated_print_visible": 201416,
+  "estimated_sold_visible": 175144
+ },
+ "notes": [
+  "Proven sold is evidence only.",
+  "Estimated sold (visible) is the main online-evidence number.",
+  "Hidden doors (Walmart / GameStop / Best Buy / in-store) are labeled guesses with online-vs-store ratios.",
+  "Best Buy treated as in-store heavy (30% online share default).",
+  "GMR bridge uses 42 confirmed Americas serials from serial tracker (60 public total with 18 E).",
+  "GMR bridge estimates boxes opened, not sealed sold.",
+  "Cross-link: https://mastersquidwardo-blip.github.io/mamo/",
+  "Friday 2026-12-25: TCGPlayer live 4096/1053 (box $25.56, display $243.16). Target carried 94k+. Amazon 3K+ bought in past month box / 100+ bought in past month display (Kings Games)."
+ ],
+ "gmr": {
+  "americas_lock": 1800,
+  "confirmed_americas_serials": 42,
+  "public_report_share_mid": 0.25,
+  "implied_pulled_mid": 168,
+  "off_market_mid": 126,
+  "boxes_per_gmr_at_450k": 250,
+  "boxes_per_gmr_at_print": 334.6490707070706,
+  "implied_boxes_opened_mid": 56221.04387878787,
+  "implied_boxes_opened_low": 35138.15242424241,
+  "implied_boxes_opened_high": 93701.73979797977,
+  "working_print_round": 602000,
+  "status": "bridge from confirmed Americas serials",
+  "note": "Uses confirmed Americas serial identities from the serial tracker. Bands boxes opened, not boxes sold. Europe E-serials excluded.",
+  "vs_sellthrough_mid_ratio": 0.10733333333333334,
+  "disagree_gt_2x": true,
+  "weak_side": "GMR serial side",
+  "opened_vs_hidden_sold_fraction": 0.10733333333333334,
+  "cross_check_note": "Implied opens ~56,221 are ~11% of hidden estimated sold ~523,799. GMR side is the weak side (serial register flat at 42 Americas since 2026-09-14). Do not average."
+ },
+ "serial_tracker": {
+  "url": "https://mastersquidwardo-blip.github.io/mamo/",
+  "repo": "https://github.com/mastersquidwardo-blip/mamo",
+  "as_of": "2026-12-25",
+  "confirmed_americas_serials": 42,
+  "confirmed_e_serials": 18,
+  "confirmed_total": 60,
+  "note": "42 Americas / 18 E (updated 2026-09-14)."
+ },
+ "hidden_channels": {
+  "label": "Labeled guesses — not proven sold",
+  "target_online": 94000,
+  "target_total_with_instore": 170909.09090909088,
+  "doors": [
+   {
+    "name": "Walmart",
+    "total": 128181.81818181816,
+    "online": 57681.81818181818,
+    "in_store": 70499.99999999999,
+    "vs_target": 0.75,
+    "online_share": 0.45,
+    "note": "No sold badge; mid prior vs Target"
+   },
+   {
+    "name": "GameStop",
+    "total": 25636.363636363632,
+    "online": 8972.72727272727,
+    "in_store": 16663.63636363636,
+    "vs_target": 0.15,
+    "online_share": 0.35,
+    "note": "Smaller door count; no usable sold count"
+   },
+   {
+    "name": "Best Buy",
+    "total": 42727.27272727272,
+    "online": 12818.181818181816,
+    "in_store": 29909.090909090904,
+    "vs_target": 0.25,
+    "online_share": 0.3,
+    "note": "In-store heavy; online often thin / not first-party verified"
+   }
+  ],
+  "other_mass": 17090.90909090909,
+  "hidden_mass_total": 290545.4545454545,
+  "defaults": {
+   "target_online_share": "55%",
+   "walmart_vs_target": "75%",
+   "gamestop_vs_target": "15%",
+   "best_buy_vs_target": "25%",
+   "best_buy_online_share": "30% (in-store heavy)"
+  }
+ },
+ "results_with_hidden": {
+  "estimated_sold": 523798.54545454535,
+  "estimated_print": 602368.3272727272,
+  "note": "Full hidden-door rebuild (~524k sold / ~602k print); headline rounded to 602,000"
+ },
+ "working_print": {
+  "americas": 602000,
+  "americas_display": 602000,
+  "label": "Hidden-door Americas print (normalized)",
+  "us_approx": 529760,
+  "boxes_per_gmr": 334.6,
+  "basis": "Full hidden-door rebuild: Target in-store lift + Walmart/GameStop/Best Buy priors + unsold factor",
+  "americas_exact": 602368.3272727272
+ },
+ "amazon_live": {
+  "box": {
+   "asin": "B0HBSNDH6Z",
+   "a1p": false,
+   "seller": "Kings Games",
+   "price": 29.9,
+   "bought_month": "3K+ bought in past month",
+   "boxes_point": 3000,
+   "status": "ok_live",
+   "note": "2026-12-25: 3K+ bought in past month (700+ bought in past week); seller Kings Games."
+  },
+  "display": {
+   "asin": "B0HD85WX2J",
+   "a1p": false,
+   "seller": "BetterShopping4You",
+   "price": 238.87,
+   "bought_month": "100+ bought in past month",
+   "displays_point": 100,
+   "boxes_equiv": 1000,
+   "status": "ok_live",
+   "note": "2026-12-25: 100+ bought in past month; seller BetterShopping4You."
+  }
+ },
+ "target_live": {
+  "url": "https://www.target.com/p/konami-yu-gi-oh-magnificent-monsters-box/-/A-1011726453",
+  "bought_month": "CARRIED 94k+ (last good 2026-09-25); 2026-12-25 Box Set shows no bought badge",
+  "boxes_point": 94000,
+  "status": "live_no_badge_carried",
+  "search_listing": {
+   "url": "https://www.target.com/p/yu-gi-oh-yu-gi-oh-magnificent-monsters-box-set/-/A-1014336016",
+   "seller": "Collectors Emporium",
+   "badge": "none"
+  }
+ },
+ "tcgplayer_live": {
+  "box": {
+   "product_id": 715291,
+   "market": 25.56,
+   "lowest": 24.95,
+   "listings": 86,
+   "total_sold": 4096,
+   "status": "ok",
+   "window": "3-month (quarter)",
+   "sold_6mo_context": 8958
+  },
+  "display": {
+   "product_id": 694826,
+   "market": 243.16,
+   "lowest": 244.98,
+   "listings": 40,
+   "total_sold": 1053,
+   "status": "ok",
+   "window": "3-month (quarter)",
+   "sold_6mo_context": 3953
+  }
+ },
+ "amazon_peak_footnote": {
+  "note": "Peak observed Amazon past-month badges (2026-10-02): 3K+ box / 200+ display. 2026-12-25 read: 3K+ bought in past month box / 100+ bought in past month display.",
+  "peak_box": 3000,
+  "peak_display": 200
+ },
+ "calc": {
+  "proven": 112626,
+  "tcg_seen": 14626,
+  "amz_seen": 4000,
+  "est_sold_vis": 175144,
+  "est_sold_vis_low": 160653.3333333333,
+  "est_sold_vis_high": 194510,
+  "print_vis": 201415.59999999998,
+  "print_vis_low": 184751.33333333328,
+  "print_vis_high": 223686.49999999997,
+  "us_print_vis": 177245.72799999997,
+  "hidden_add": 290545.4545454545,
+  "est_sold_hidden": 523798.54545454535,
+  "print_hidden": 602368.3272727272,
+  "print_hidden_low": 568997.6969696968,
+  "print_hidden_high": 641345.5909090908,
+  "print_round": 602000,
+  "boxes_per_gmr": 334.6490707070706,
+  "gmr_mid": 56221.04387878787,
+  "gmr_low": 35138.15242424241,
+  "gmr_high": 93701.73979797977,
+  "opened_frac": 0.10733333333333334
+ }
+}
